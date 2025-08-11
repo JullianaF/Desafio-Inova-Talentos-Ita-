@@ -1,0 +1,27 @@
+# Título do Projeto: Desafio Técnico – Projeto P&D Multicloud com IA
+
+# Candidato: Julliana Rodrigues
+
+# Trilha Escolhida: Trilha A – Dados & IA
+
+Resumo do Projeto:
+
+Este projeto foi desenvolvido como parte do desafio técnico para a vaga de bolsista graduado no Programa Inova Talentos, com foco na Trilha A – Dados & IA.
+
+ O objetivo principal foi construir um protótipo de um pipeline de dados para ingestão, processamento e análise de precificação de serviços em nuvem, com a aplicação de um modelo de Machine Learning.
+
+O pipeline de dados inclui a ingestão e o processamento dos dados de custo, seguidos pela implementação de um modelo de Machine Learning com o propósito de prever custos futuros em provedores de nuvem para auxiliar empresas na tomada de decisões.
+
+Todo o processo foi executado com sucesso e os resultados estão detalhados nos notebooks de análise. Para facilitar a visualização, os principais gráficos e saídas foram salvos como prints de tela e estão disponíveis na pasta de outputs.
+
+# === A entrega completa inclui: == # 
+
+1. Código-fonte comentado.
+
+2. Notebook detalhado com a explicação do pipeline e do modelo.
+
+3. Prints de tela dos principais resultados.
+
+4. Arquivo .csv com os dados tratados e as previsões do modelo.
+
+Esta entrega demonstra a implementação de um pipeline de dados funcional e a capacidade de documentar e apresentar os resultados de forma clara e consistente.
